@@ -1,0 +1,18 @@
+<button
+  [ngClass]="{
+    primary: variant() === 'primary',
+    secondary: variant() === 'secondary',
+    link: variant() === 'link',
+    reset: type() === 'reset',
+    loading: loading(),
+  }"
+  [type]="type()"
+  [disabled]="disabled() || loading()"
+  [attr.aria-label]="label()"
+  [attr.aria-busy]="loading()"
+  (click)="!disabled() && !loading() && onClick()"
+>
+  <ng-content select="[uiButtonIcon]" />
+
+  {{ label() }}
+</button>

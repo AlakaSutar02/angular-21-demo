@@ -1,0 +1,68 @@
+/* Center the form container on the screen */
+.login-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.login-container h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+  color: #333333;
+  font-size: 24px;
+  text-align: center;
+}
+
+/* Form structure layout */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Stack label and input vertically */
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #555555;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Style the inputs */
+input {
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: #4f46e5; /* Modern Indigo focus ring */
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* Validation error text style */
+.error {
+  display: block;
+  margin-top: 4px;
+  color: #dc2626; /* Crimson red */
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* Optional: Make the button component span full width if needed */
+ui-button {
+  margin-top: 8px;
+  display: block;
+  width: 100%;
+}

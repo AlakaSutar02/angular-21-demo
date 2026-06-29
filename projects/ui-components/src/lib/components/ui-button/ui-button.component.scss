@@ -1,0 +1,85 @@
+$button-height: 2.75rem;
+$border-radius: 0.5rem;
+$primary-bg: #1f6feb;
+$primary-color: #ffffff;
+$secondary-bg: transparent;
+$secondary-border: #1f6feb;
+$secondary-color: #1f6feb;
+$link-color: #1f6feb;
+$disabled-bg: #f2f2f2;
+$disabled-color: #8c96a6;
+$loading-bg: #cbd5e1;
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 6rem;
+  height: $button-height;
+  padding: 0 1.25rem;
+  border-radius: $border-radius;
+  border: 1px solid transparent;
+  font-weight: 600;
+  line-height: 1;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition:
+    background-color 0.18s ease,
+    color 0.18s ease,
+    border-color 0.18s ease,
+    opacity 0.18s ease;
+  user-select: none;
+  background: $primary-bg;
+  color: $primary-color;
+
+  &:focus-visible {
+    outline: 3px solid rgba($primary-bg, 0.35);
+    outline-offset: 2px;
+  }
+
+  &.secondary {
+    background: $secondary-bg;
+    color: $secondary-color;
+    border-color: $secondary-border;
+  }
+
+  &.link {
+    background: transparent;
+    color: $link-color;
+    border-color: transparent;
+    padding: 0;
+    min-width: auto;
+    height: auto;
+  }
+
+  &.reset {
+    background: transparent;
+    color: inherit;
+    border-color: transparent;
+    padding: 0;
+    min-width: auto;
+    height: auto;
+  }
+
+  &.loading {
+    cursor: wait;
+    opacity: 0.85;
+    background: $loading-bg;
+    color: $disabled-color;
+    border-color: transparent;
+  }
+
+  &:disabled,
+  &[aria-busy='true'] {
+    cursor: not-allowed;
+    opacity: 0.65;
+    background: $disabled-bg;
+    color: $disabled-color;
+    border-color: transparent;
+  }
+}
+
+.full-width button {
+  width: 100%;
+}

@@ -1,0 +1,15 @@
+{
+  "extends": "../../../tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "types": ["node"],
+    "jsx": "react",
+    "paths": {
+      "@/*": ["src/*"],
+      "ui-components": ["src/public-api"],
+      "ui-components/*": ["src/*"]
+    }
+  },
+  "exclude": ["src/test.ts", "**/*.spec.ts"],
+  "include": ["src/**/*", ".storybook/**/*"]
+}

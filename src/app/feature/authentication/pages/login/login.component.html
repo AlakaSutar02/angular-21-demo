@@ -1,0 +1,29 @@
+<div class="login-container">
+  <h2>Login</h2>
+
+  <form (submit)="onSubmit($event)">
+    <div>
+      <label>
+        Email
+        <input type="email" [formField]="loginForm.email" />
+      </label>
+      @if (loginForm.email().touched() && loginForm.email().invalid()) {
+        <span class="error">
+          {{ loginForm.email().errors()[0].message }}
+        </span>
+      }
+    </div>
+    <div>
+      <label>
+        Password
+        <input type="password" [formField]="loginForm.password" />
+      </label>
+      @if (loginForm.password().touched() && loginForm.password().invalid()) {
+        <span class="error">
+          {{ loginForm.password().errors()[0].message }}
+        </span>
+      }
+    </div>
+    <ui-button label="Login" type="submit"></ui-button>
+  </form>
+</div>

@@ -1,0 +1,18 @@
+{
+  "extends": "../../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../../out-tsc/spec",
+    // "types": ["node", "vitest/globals"],
+    "composite": true,
+    "declaration": true
+  },
+  "include": ["src/test-setup.ts", "*/.spec.ts", "*/.d.ts", "src/*/.ts"],
+  "angularCompilerOptions": {
+    "extendedDiagnostics": {
+      "checks": {
+        "nullishCoalescingNotNullable": "suppress",
+        "optionalChainNotNullable": "suppress"
+      }
+    }
+  }
+}
